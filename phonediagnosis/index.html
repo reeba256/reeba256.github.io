@@ -1,0 +1,1125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>Phone Diagnosis – iPhone Hardware &amp; Functionality Check</title>
+    <meta name="description" content="Phone Diagnosis is the complete diagnostic tool for your iPhone. Run quick automatic scans, detailed hardware tests, guided handover checks for buying or selling, and export PDF reports.">
+    <meta name="keywords" content="Phone Diagnosis, iPhone diagnostic, iPhone hardware test, screen test, touch test, camera test, microphone test, used iPhone check, battery health, iOS 15">
+    <meta name="author" content="Reeba Sebastian">
+
+    <!-- Open Graph / Social Sharing -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://reeba256.github.io/phonediagnosis/">
+    <meta property="og:title" content="Phone Diagnosis – iPhone Hardware &amp; Functionality Check">
+    <meta property="og:description" content="Buying or selling a used iPhone? Phone Diagnosis checks every component with automated scans, detailed tests, handover checklist, and PDF reports.">
+    <meta property="og:image" content="https://reeba256.github.io/phonediagnosis/Icon.png">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Phone Diagnosis – iPhone Diagnostic App">
+    <meta name="twitter:description" content="Quick scans, comprehensive hardware checks, and used iPhone handover inspection. Free on the App Store.">
+    <meta name="twitter:image" content="https://reeba256.github.io/phonediagnosis/Icon.png">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="Icon.png">
+    <link rel="apple-touch-icon" href="Icon.png">
+
+    <!-- iOS Smart App Banner -->
+    <meta name="apple-itunes-app" content="app-id=6832833981">
+
+    <!-- Mobile redirect to App Store after delay (matches repository pattern) -->
+    <script>
+        (function () {
+            var ua = navigator.userAgent || navigator.vendor || window.opera;
+            if (/iphone|ipad|ipod/i.test(ua)) {
+                setTimeout(function () {
+                    window.location.replace(
+                        'https://apps.apple.com/app/apple-store/id6832833981'
+                    );
+                }, 1500);
+            }
+        })();
+    </script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        /* ── Reset & CSS Variables ─────────────────────── */
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        :root {
+            --brand-primary:   #34c759;          /* iOS Health / Diagnostic Green */
+            --brand-primary-rgb: 52, 199, 89;
+            --brand-dark:      #248a3d;
+            --brand-light:     #eafaf1;
+            --brand-blue:      #0071e3;
+            --brand-gradient:  linear-gradient(135deg, #34c759 0%, #0071e3 100%);
+
+            --color-bg:        #f5f7fa;
+            --color-surface:   #ffffff;
+            --color-text:      #1d1d1f;
+            --color-muted:     #6e6e73;
+            --color-border:    #e5e7eb;
+            --color-card-border: rgba(0, 0, 0, 0.06);
+            --color-footer:    #1d1d1f;
+
+            --radius-sm:  8px;
+            --radius-md:  16px;
+            --radius-lg:  22px;
+            --radius-xl:  28px;
+
+            --shadow-sm:   0 2px 8px rgba(0, 0, 0, 0.04);
+            --shadow-card: 0 4px 20px rgba(0, 0, 0, 0.06);
+            --shadow-lift: 0 12px 36px rgba(0, 0, 0, 0.10);
+            --shadow-btn:  0 4px 16px rgba(52, 199, 89, 0.35);
+
+            --max-width: 980px;
+            --font-main: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Inter", sans-serif;
+            --transition: 0.25s ease;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --color-bg:        #0f141c;
+                --color-surface:   #192231;
+                --color-text:      #f5f5f7;
+                --color-muted:     #98989d;
+                --color-border:    #2a3649;
+                --color-card-border: rgba(255, 255, 255, 0.08);
+                --brand-light:     rgba(52, 199, 89, 0.15);
+                --shadow-card:     0 4px 24px rgba(0, 0, 0, 0.35);
+                --shadow-lift:     0 12px 40px rgba(0, 0, 0, 0.50);
+            }
+        }
+
+        html {
+            font-size: 16px;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: var(--font-main);
+            background-color: var(--color-bg);
+            color: var(--color-text);
+            line-height: 1.6;
+            min-height: 100dvh;
+            display: flex;
+            flex-direction: column;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* ── Container ─────────────────────────────────── */
+        .container {
+            inline-size: 100%;
+            max-inline-size: var(--max-width);
+            margin-inline: auto;
+            padding-inline: 1.25rem;
+        }
+
+        /* ── Header / Hero Landmark ────────────────────── */
+        header {
+            background-color: var(--color-surface);
+            border-bottom: 1px solid var(--color-border);
+            padding-block: clamp(2.5rem, 5vw, 4rem) clamp(2rem, 4vw, 3rem);
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        header::before {
+            content: "";
+            position: absolute;
+            inset-block-start: 0;
+            inset-inline: 0;
+            block-size: 5px;
+            background: var(--brand-gradient);
+        }
+
+        .header-inner {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 1.25rem;
+            max-inline-size: 700px;
+            margin-inline: auto;
+        }
+
+        .app-icon-wrap {
+            inline-size: 110px;
+            block-size: 110px;
+            border-radius: var(--radius-lg);
+            padding: 4px;
+            background: var(--color-surface);
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+            border: 1px solid var(--color-border);
+            transition: transform var(--transition), box-shadow var(--transition);
+        }
+
+        .app-icon-wrap:hover {
+            transform: scale(1.04);
+            box-shadow: 0 12px 36px rgba(52, 199, 89, 0.25);
+        }
+
+        .app-icon-img {
+            inline-size: 100%;
+            block-size: 100%;
+            border-radius: 18px;
+            object-fit: cover;
+            display: block;
+        }
+
+        h1 {
+            font-size: clamp(2rem, 5vw, 3rem);
+            font-weight: 800;
+            letter-spacing: -0.02em;
+            color: var(--color-text);
+            line-height: 1.15;
+        }
+
+        .header-tagline {
+            font-size: clamp(1rem, 2.5vw, 1.25rem);
+            color: var(--color-muted);
+            font-weight: 500;
+            max-inline-size: 560px;
+        }
+
+        .pill-badges {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            justify-content: center;
+            margin-block: 0.25rem 0.5rem;
+        }
+
+        .pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            background: var(--brand-light);
+            color: var(--brand-dark);
+            font-size: 0.78rem;
+            font-weight: 700;
+            padding: 0.35rem 0.85rem;
+            border-radius: 999px;
+            letter-spacing: 0.01em;
+            border: 1px solid rgba(52, 199, 89, 0.25);
+        }
+
+        @media (prefers-color-scheme: dark) {
+            .pill {
+                color: #58d67a;
+            }
+        }
+
+        .store-badge-group {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.75rem;
+            justify-content: center;
+            margin-block-start: 0.5rem;
+        }
+
+        .appstore-button {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.75rem;
+            background: #000000;
+            color: #ffffff;
+            border-radius: var(--radius-sm);
+            padding: 0.65rem 1.4rem;
+            text-decoration: none;
+            font-weight: 600;
+            transition: transform var(--transition), box-shadow var(--transition), background-color var(--transition);
+            box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .appstore-button:hover {
+            transform: translateY(-2px);
+            background: #1c1c1e;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+        }
+
+        .appstore-button svg {
+            flex-shrink: 0;
+            inline-size: 26px;
+            block-size: 26px;
+        }
+
+        .btn-text {
+            display: flex;
+            flex-direction: column;
+            text-align: left;
+            line-height: 1.15;
+        }
+
+        .btn-sub {
+            font-size: 0.68rem;
+            font-weight: 400;
+            opacity: 0.85;
+            letter-spacing: 0.02em;
+        }
+
+        .btn-main {
+            font-size: 1.05rem;
+            font-weight: 700;
+            letter-spacing: -0.01em;
+        }
+
+        /* ── Main Content Area ─────────────────────────── */
+        main {
+            flex: 1;
+            padding-block: clamp(2rem, 4vw, 3.5rem);
+        }
+
+        .section-gap {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+        }
+
+        /* ── Cards ─────────────────────────────────────── */
+        .card {
+            background: var(--color-surface);
+            border-radius: var(--radius-lg);
+            border: 1px solid var(--color-card-border);
+            box-shadow: var(--shadow-card);
+            overflow: hidden;
+            transition: box-shadow var(--transition);
+        }
+
+        .card:hover {
+            box-shadow: var(--shadow-lift);
+        }
+
+        .card-header {
+            padding: 1.25rem 1.75rem 0.75rem;
+            border-bottom: 1px solid var(--color-border);
+            display: flex;
+            align-items: center;
+            gap: 0.6rem;
+        }
+
+        .card-header h2 {
+            font-size: clamp(1.2rem, 2.5vw, 1.45rem);
+            font-weight: 700;
+            color: var(--color-text);
+            letter-spacing: -0.01em;
+        }
+
+        .card-body {
+            padding: 1.75rem;
+        }
+
+        .card-body p + p {
+            margin-block-start: 1rem;
+        }
+
+        .lead-text {
+            font-size: 1.1rem;
+            font-weight: 500;
+            color: var(--color-text);
+            line-height: 1.6;
+        }
+
+        .highlight-box {
+            margin-block-start: 1.25rem;
+            padding: 1rem 1.25rem;
+            background: var(--brand-light);
+            border-inline-start: 4px solid var(--brand-primary);
+            border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+            font-size: 0.95rem;
+            color: var(--color-text);
+        }
+
+        /* ── Screenshots Gallery ───────────────────────── */
+        .screenshots-section {
+            margin-block: 0.5rem;
+        }
+
+        .section-label {
+            font-size: 0.78rem;
+            font-weight: 800;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: var(--brand-primary);
+            margin-block-end: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        .section-label::after {
+            content: '';
+            flex: 1;
+            block-size: 1px;
+            background: var(--color-border);
+        }
+
+        .screenshots-track {
+            display: flex;
+            gap: 1.25rem;
+            overflow-x: auto;
+            scroll-snap-type: x mandatory;
+            -webkit-overflow-scrolling: touch;
+            padding-block-end: 1rem;
+            scrollbar-width: thin;
+            scrollbar-color: var(--brand-primary) var(--color-border);
+        }
+
+        .screenshots-track::-webkit-scrollbar {
+            block-size: 6px;
+        }
+
+        .screenshots-track::-webkit-scrollbar-track {
+            background: var(--color-border);
+            border-radius: 6px;
+        }
+
+        .screenshots-track::-webkit-scrollbar-thumb {
+            background: var(--brand-primary);
+            border-radius: 6px;
+        }
+
+        .screenshot-card {
+            flex: 0 0 auto;
+            scroll-snap-align: start;
+            inline-size: clamp(210px, 44vw, 260px);
+            background: var(--color-surface);
+            border-radius: var(--radius-md);
+            overflow: hidden;
+            box-shadow: var(--shadow-card);
+            border: 1px solid var(--color-border);
+            display: flex;
+            flex-direction: column;
+            transition: transform var(--transition);
+        }
+
+        .screenshot-card:hover {
+            transform: translateY(-4px);
+        }
+
+        .screenshot-card img {
+            inline-size: 100%;
+            block-size: auto;
+            aspect-ratio: 640 / 1136;
+            display: block;
+            object-fit: cover;
+            background: #e2e8f0;
+        }
+
+        .screenshot-caption {
+            padding: 0.85rem 1rem;
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: var(--color-text);
+            text-align: center;
+            background: var(--color-surface);
+            border-top: 1px solid var(--color-border);
+        }
+
+        /* ── Core Features Grid ────────────────────────── */
+        .features-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1.25rem;
+        }
+
+        @media (min-width: 640px) {
+            .features-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        .feature-box {
+            padding: 1.4rem;
+            border-radius: var(--radius-md);
+            background: var(--color-bg);
+            border: 1px solid var(--color-border);
+            display: flex;
+            flex-direction: column;
+            gap: 0.6rem;
+            transition: border-color var(--transition), transform var(--transition);
+        }
+
+        .feature-box:hover {
+            border-color: var(--brand-primary);
+            transform: translateY(-2px);
+        }
+
+        .feature-icon-title {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        .feature-icon {
+            inline-size: 40px;
+            block-size: 40px;
+            border-radius: 10px;
+            background: var(--brand-light);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.25rem;
+            flex-shrink: 0;
+        }
+
+        .feature-box h3 {
+            font-size: 1.05rem;
+            font-weight: 700;
+            color: var(--color-text);
+        }
+
+        .feature-box p {
+            font-size: 0.92rem;
+            color: var(--color-muted);
+            line-height: 1.5;
+        }
+
+        /* ── Diagnostics Suite List ────────────────────── */
+        .suite-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 0.85rem;
+        }
+
+        @media (min-width: 768px) {
+            .suite-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        .suite-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 0.85rem;
+            padding: 0.9rem 1.1rem;
+            background: var(--color-bg);
+            border-radius: var(--radius-sm);
+            border: 1px solid var(--color-border);
+            font-size: 0.92rem;
+            transition: border-color var(--transition);
+        }
+
+        .suite-item:hover {
+            border-color: var(--brand-primary);
+        }
+
+        .suite-glyph {
+            font-size: 1.2rem;
+            line-height: 1.2;
+            flex-shrink: 0;
+        }
+
+        .suite-content {
+            display: flex;
+            flex-direction: column;
+            gap: 0.15rem;
+        }
+
+        .suite-title {
+            font-weight: 700;
+            color: var(--color-text);
+        }
+
+        .suite-desc {
+            font-size: 0.84rem;
+            color: var(--color-muted);
+        }
+
+        /* ── Handover Checklist ────────────────────────── */
+        .handover-list {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 0.85rem;
+        }
+
+        .handover-list li {
+            display: flex;
+            align-items: flex-start;
+            gap: 0.85rem;
+            padding: 1rem 1.25rem;
+            background: var(--color-bg);
+            border-radius: var(--radius-sm);
+            border: 1px solid var(--color-border);
+            font-size: 0.95rem;
+        }
+
+        .check-badge {
+            inline-size: 24px;
+            block-size: 24px;
+            border-radius: 50%;
+            background: var(--brand-primary);
+            color: #ffffff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.8rem;
+            font-weight: 800;
+            flex-shrink: 0;
+            margin-block-start: 0.15rem;
+        }
+
+        /* ── Specs / Metadata Table ────────────────────── */
+        .specs-table {
+            inline-size: 100%;
+            border-collapse: collapse;
+            font-size: 0.92rem;
+        }
+
+        .specs-table tr {
+            border-bottom: 1px solid var(--color-border);
+        }
+
+        .specs-table tr:last-child {
+            border-bottom: none;
+        }
+
+        .specs-table th {
+            inline-size: 35%;
+            padding: 0.85rem 1rem;
+            text-align: start;
+            font-weight: 600;
+            color: var(--color-muted);
+            background: var(--color-bg);
+        }
+
+        .specs-table td {
+            padding: 0.85rem 1rem;
+            color: var(--color-text);
+            font-weight: 500;
+        }
+
+        /* ── Call To Action Section ────────────────────── */
+        .cta-section {
+            background: var(--brand-gradient);
+            border-radius: var(--radius-xl);
+            padding: clamp(2.5rem, 6vw, 3.5rem) clamp(1.5rem, 4vw, 2.5rem);
+            text-align: center;
+            color: #ffffff;
+            box-shadow: 0 16px 40px rgba(52, 199, 89, 0.3);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .cta-section h2 {
+            font-size: clamp(1.6rem, 4vw, 2.3rem);
+            font-weight: 800;
+            letter-spacing: -0.02em;
+            margin-block-end: 0.6rem;
+        }
+
+        .cta-section p {
+            font-size: clamp(0.95rem, 2vw, 1.15rem);
+            opacity: 0.92;
+            max-inline-size: 560px;
+            margin-inline: auto;
+            margin-block-end: 1.75rem;
+        }
+
+        .cta-section .appstore-button {
+            background: #ffffff;
+            color: #000000;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+            border: none;
+        }
+
+        .cta-section .appstore-button:hover {
+            background: #f5f5f7;
+            transform: translateY(-3px);
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.3);
+        }
+
+        /* ── Legal & Privacy Cards ─────────────────────── */
+        .legal-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1.5rem;
+        }
+
+        @media (min-width: 768px) {
+            .legal-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        .legal-card {
+            background: var(--color-surface);
+            border-radius: var(--radius-md);
+            border: 1px solid var(--color-card-border);
+            padding: 1.5rem;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .legal-card h3 {
+            font-size: 1.05rem;
+            font-weight: 700;
+            color: var(--color-text);
+            margin-block-end: 0.5rem;
+        }
+
+        .legal-card p {
+            font-size: 0.88rem;
+            color: var(--color-muted);
+            line-height: 1.55;
+        }
+
+        .legal-card a {
+            color: var(--brand-blue);
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .legal-card a:hover {
+            text-decoration: underline;
+        }
+
+        /* ── Footer Landmark ───────────────────────────── */
+        footer {
+            background: var(--color-footer);
+            color: rgba(255, 255, 255, 0.7);
+            padding-block: 2.25rem;
+            border-top: 1px solid var(--color-border);
+            text-align: center;
+            font-size: 0.88rem;
+        }
+
+        footer .footer-links {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 1.5rem;
+            margin-block-end: 1rem;
+        }
+
+        footer a {
+            color: rgba(255, 255, 255, 0.9);
+            text-decoration: none;
+            transition: color var(--transition);
+        }
+
+        footer a:hover {
+            color: #ffffff;
+            text-decoration: underline;
+        }
+
+        /* ── Responsive Refinements ────────────────────── */
+        @media (max-width: 600px) {
+            .appstore-button {
+                inline-size: 100%;
+                justify-content: center;
+            }
+
+            .card-body {
+                padding: 1.25rem;
+            }
+
+            .specs-table th {
+                inline-size: 45%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ══ HEADER / HERO LANDMARK ════════════════════════ -->
+    <header>
+        <div class="container">
+            <div class="header-inner">
+                <div class="app-icon-wrap">
+                    <img class="app-icon-img"
+                         src="Icon.png"
+                         alt="Phone Diagnosis App Icon"
+                         width="102"
+                         height="102"
+                         fetchpriority="high">
+                </div>
+
+                <h1>Phone Diagnosis</h1>
+                <p class="header-tagline">iPhone Hardware &amp; Functionality Check</p>
+
+                <div class="pill-badges">
+                    <span class="pill">✓ iOS 15.0+ Compatible</span>
+                    <span class="pill">🌐 47 Languages</span>
+                    <span class="pill">🔒 100% Private &amp; Local</span>
+                    <span class="pill">🆓 Free Download</span>
+                </div>
+
+                <div class="store-badge-group">
+                    <a id="header-download-btn"
+                       class="appstore-button"
+                       href="https://apps.apple.com/app/apple-store/id6832833981"
+                       target="_blank"
+                       rel="noopener"
+                       aria-label="Download Phone Diagnosis on the Apple App Store">
+                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                            <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/>
+                        </svg>
+                        <span class="btn-text">
+                            <span class="btn-sub">Download on the</span>
+                            <span class="btn-main">App Store</span>
+                        </span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ══ MAIN CONTENT LANDMARK ═════════════════════════ -->
+    <main>
+        <div class="container section-gap">
+
+            <!-- Overview Section -->
+            <article class="card" id="overview">
+                <div class="card-header">
+                    <h2>About Phone Diagnosis</h2>
+                </div>
+                <div class="card-body">
+                    <p class="lead-text">
+                        Buying or selling a used iPhone? <strong>Phone Diagnosis</strong> checks it for you.
+                    </p>
+                    <p>
+                        Whether you are inspecting a pre-owned iPhone before buying, validating your device before selling, or troubleshooting internal hardware quirks, Phone Diagnosis gives you immediate, transparent, and verifiable test results.
+                    </p>
+                    <div class="highlight-box">
+                        <strong>Honest Hardware Verification:</strong> Only the checks your device can really perform are shown. A result the phone cannot physically measure is never counted as passed.
+                    </div>
+                </div>
+            </article>
+
+            <!-- Screenshots Gallery -->
+            <section class="screenshots-section" id="screenshots" aria-label="App Screenshots">
+                <p class="section-label">App Screenshots &amp; Interface</p>
+                <div class="screenshots-track">
+                    <figure class="screenshot-card">
+                        <img src="screenshot1.jpg"
+                             alt="Phone Diagnosis Quick Scan screen"
+                             width="640"
+                             height="1136"
+                             loading="lazy">
+                        <figcaption class="screenshot-caption">Quick Scan – One-Tap Automatic Checks</figcaption>
+                    </figure>
+
+                    <figure class="screenshot-card">
+                        <img src="screenshot2.jpg"
+                             alt="Phone Diagnosis Detailed Scan screen"
+                             width="640"
+                             height="1136"
+                             loading="lazy">
+                        <figcaption class="screenshot-caption">Detailed Scan – Comprehensive Hardware</figcaption>
+                    </figure>
+
+                    <figure class="screenshot-card">
+                        <img src="screenshot3.jpg"
+                             alt="Phone Diagnosis Handover Check screen"
+                             width="640"
+                             height="1136"
+                             loading="lazy">
+                        <figcaption class="screenshot-caption">Handover Check – Buying &amp; Selling Guide</figcaption>
+                    </figure>
+
+                    <figure class="screenshot-card">
+                        <img src="screenshot4.jpg"
+                             alt="Phone Diagnosis Share PDF Report screen"
+                             width="640"
+                             height="1136"
+                             loading="lazy">
+                        <figcaption class="screenshot-caption">Share Report – PDF Verification Certificate</figcaption>
+                    </figure>
+                </div>
+            </section>
+
+            <!-- Core Features -->
+            <section class="card" id="features">
+                <div class="card-header">
+                    <h2>Key Capabilities</h2>
+                </div>
+                <div class="card-body">
+                    <div class="features-grid">
+                        <div class="feature-box">
+                            <div class="feature-icon-title">
+                                <div class="feature-icon" aria-hidden="true">⚡</div>
+                                <h3>Quick Scan</h3>
+                            </div>
+                            <p>One tap runs a full set of automatic tests across Wi-Fi, Bluetooth, mobile data, GPS, sensors, speaker, microphone, cameras and flash, showing a clear pass/fail result for each.</p>
+                        </div>
+
+                        <div class="feature-box">
+                            <div class="feature-icon-title">
+                                <div class="feature-icon" aria-hidden="true">🔍</div>
+                                <h3>Detailed Scan</h3>
+                            </div>
+                            <p>Step-by-step interactive inspection of every hardware component: touch screen coverage, multi-touch, display color quality, buttons, haptics, microphones, and cameras.</p>
+                        </div>
+
+                        <div class="feature-box">
+                            <div class="feature-icon-title">
+                                <div class="feature-icon" aria-hidden="true">🤝</div>
+                                <h3>Handover Check</h3>
+                            </div>
+                            <p>Go beyond hardware with guided peace-of-mind checks when buying or handing over a used iPhone: battery health, carrier lock status, Apple Account sign-out, and Find My.</p>
+                        </div>
+
+                        <div class="feature-box">
+                            <div class="feature-icon-title">
+                                <div class="feature-icon" aria-hidden="true">📄</div>
+                                <h3>Share a Report</h3>
+                            </div>
+                            <p>Save all your inspection results as a clean, standardized PDF document to share instantly with the buyer, seller, technician, or marketplace listing.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Complete Diagnostic Checks Breakdown -->
+            <section class="card" id="diagnostics">
+                <div class="card-header">
+                    <h2>What Does Phone Diagnosis Test?</h2>
+                </div>
+                <div class="card-body">
+                    <p style="margin-block-end: 1.25rem;">
+                        Our test suite covers all primary internal and external iPhone subsystems:
+                    </p>
+                    <div class="suite-grid">
+                        <div class="suite-item">
+                            <span class="suite-glyph" aria-hidden="true">📱</span>
+                            <div class="suite-content">
+                                <span class="suite-title">Touch Screen &amp; Multi-touch</span>
+                                <span class="suite-desc">Screen edge grid coverage, dead touch zones, and multi-finger response.</span>
+                            </div>
+                        </div>
+
+                        <div class="suite-item">
+                            <span class="suite-glyph" aria-hidden="true">🎨</span>
+                            <div class="suite-content">
+                                <span class="suite-title">Display Quality &amp; Pixels</span>
+                                <span class="suite-desc">Full-screen RGB test patterns for dead pixels, backlight bleed, and uniformity.</span>
+                            </div>
+                        </div>
+
+                        <div class="suite-item">
+                            <span class="suite-glyph" aria-hidden="true">📳</span>
+                            <div class="suite-content">
+                                <span class="suite-title">Haptic Engine &amp; Vibration</span>
+                                <span class="suite-desc">Taptic Engine pulses, subtle feedback, and strong vibration motors.</span>
+                            </div>
+                        </div>
+
+                        <div class="suite-item">
+                            <span class="suite-glyph" aria-hidden="true">🔘</span>
+                            <div class="suite-content">
+                                <span class="suite-title">Physical Buttons &amp; Switches</span>
+                                <span class="suite-desc">Volume Up, Volume Down, Silent / Ring switch, and Side / Power button.</span>
+                            </div>
+                        </div>
+
+                        <div class="suite-item">
+                            <span class="suite-glyph" aria-hidden="true">📷</span>
+                            <div class="suite-content">
+                                <span class="suite-title">Front &amp; Rear Cameras + Flash</span>
+                                <span class="suite-desc">FaceTime camera, multi-lens rear cameras, auto-focus, and True Tone flash.</span>
+                            </div>
+                        </div>
+
+                        <div class="suite-item">
+                            <span class="suite-glyph" aria-hidden="true">🎙️</span>
+                            <div class="suite-content">
+                                <span class="suite-title">Microphones, Speakers &amp; Earpiece</span>
+                                <span class="suite-desc">Stereo bottom speakers, top call receiver, and directional noise-cancelling mics.</span>
+                            </div>
+                        </div>
+
+                        <div class="suite-item">
+                            <span class="suite-glyph" aria-hidden="true">🧭</span>
+                            <div class="suite-content">
+                                <span class="suite-title">Motion, Compass &amp; Barometer</span>
+                                <span class="suite-desc">Accelerometer, gyroscope, digital compass orientation, and atmospheric pressure.</span>
+                            </div>
+                        </div>
+
+                        <div class="suite-item">
+                            <span class="suite-glyph" aria-hidden="true">🔐</span>
+                            <div class="suite-content">
+                                <span class="suite-title">Face ID / Touch ID Biometrics</span>
+                                <span class="suite-desc">TrueDepth camera authentication sensor or capacitive Touch ID sensor.</span>
+                            </div>
+                        </div>
+
+                        <div class="suite-item">
+                            <span class="suite-glyph" aria-hidden="true">📶</span>
+                            <div class="suite-content">
+                                <span class="suite-title">Wi-Fi, Bluetooth &amp; Cellular</span>
+                                <span class="suite-desc">Wi-Fi connection latency, Bluetooth hardware state, and mobile data speed.</span>
+                            </div>
+                        </div>
+
+                        <div class="suite-item">
+                            <span class="suite-glyph" aria-hidden="true">📞</span>
+                            <div class="suite-content">
+                                <span class="suite-title">Phone Call Audio Routing</span>
+                                <span class="suite-desc">Audio clarity through receiver, speakerphone mode, and microphone capture.</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Used Phone Handover Guide -->
+            <section class="card" id="handover">
+                <div class="card-header">
+                    <h2>Used iPhone Handover Guide</h2>
+                </div>
+                <div class="card-body">
+                    <p style="margin-block-end: 1.25rem;">
+                        Before handing cash over or shipping a sold device, Phone Diagnosis walks you through critical Apple security checks:
+                    </p>
+                    <ul class="handover-list">
+                        <li>
+                            <span class="check-badge" aria-hidden="true">1</span>
+                            <div>
+                                <strong>Battery Health &amp; Maximum Capacity:</strong> Verify real battery percentage, cycle status, and ensure no non-genuine battery replacement warnings are present.
+                            </div>
+                        </li>
+                        <li>
+                            <span class="check-badge" aria-hidden="true">2</span>
+                            <div>
+                                <strong>Carrier Lock / SIM Status:</strong> Confirm that the iPhone is fully unlocked and can accept SIM cards and eSIMs from any cellular provider worldwide.
+                            </div>
+                        </li>
+                        <li>
+                            <span class="check-badge" aria-hidden="true">3</span>
+                            <div>
+                                <strong>Apple Account / iCloud Sign-Out:</strong> Ensure the seller has fully signed out of their Apple ID to prevent the phone from being locked to an unknown account.
+                            </div>
+                        </li>
+                        <li>
+                            <span class="check-badge" aria-hidden="true">4</span>
+                            <div>
+                                <strong>Find My &amp; Activation Lock Disabled:</strong> Verify Activation Lock is completely turned off so the new buyer can set up and restore the device seamlessly.
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- Specifications Table -->
+            <section class="card" id="specs">
+                <div class="card-header">
+                    <h2>Application Specifications</h2>
+                </div>
+                <div class="card-body" style="padding: 0;">
+                    <table class="specs-table">
+                        <tbody>
+                            <tr>
+                                <th scope="row">App Name</th>
+                                <td>Phone Diagnosis</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Developer</th>
+                                <td>Reeba Sebastian</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Category</th>
+                                <td>Utilities &amp; Productivity</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Compatibility</th>
+                                <td>Requires iOS 15.0 or later. Compatible with iPhone, iPad, and iPod touch.</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Languages</th>
+                                <td>Available in 47 languages (including English, Spanish, French, German, Japanese, Chinese, Hindi, Arabic, Indonesian, and more).</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Price</th>
+                                <td>Free</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">App Store ID</th>
+                                <td>6832833981</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- Bottom CTA Section -->
+            <section class="cta-section" id="download" aria-label="Download Phone Diagnosis">
+                <h2>Test Your iPhone in Minutes</h2>
+                <p>Download Phone Diagnosis for free on the App Store to test your device hardware or verify a used iPhone purchase.</p>
+
+                <div class="store-badge-group">
+                    <a id="cta-download-btn"
+                       class="appstore-button"
+                       href="https://apps.apple.com/app/apple-store/id6832833981"
+                       target="_blank"
+                       rel="noopener"
+                       aria-label="Download Phone Diagnosis on the Apple App Store">
+                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                            <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/>
+                        </svg>
+                        <span class="btn-text">
+                            <span class="btn-sub">Download on the</span>
+                            <span class="btn-main">App Store</span>
+                        </span>
+                    </a>
+                </div>
+            </section>
+
+            <!-- Legal, Courtesy & Privacy Policy Grid -->
+            <div class="legal-grid" id="legal">
+                <article class="legal-card" id="privacy-policy">
+                    <h3>Privacy Policy</h3>
+                    <p>
+                        Phone Diagnosis is built with strict privacy by design. All diagnostic routines, hardware sensor evaluations, and benchmarks are executed locally on your device.
+                    </p>
+                    <p style="margin-block-start: 0.6rem;">
+                        The application does not collect, log, transmit, or share any personal information, location traces, contact records, or diagnostic test results. Any PDF inspection reports generated are saved strictly to your local device storage and are only shared if you explicitly choose to export them.
+                    </p>
+                </article>
+
+                <article class="legal-card" id="support">
+                    <h3>Courtesy &amp; Support</h3>
+                    <p>
+                        All trademarks, service marks, product names, and company names or logos mentioned are the property of their respective owners.
+                    </p>
+                    <p style="margin-block-start: 0.6rem;">
+                        Have feedback, questions, or encountered an issue with your device checks? Contact developer support at
+                        <a href="mailto:reebasebastian@icloud.com?subject=Phone%20Diagnosis%20Support">reebasebastian@icloud.com</a>.
+                    </p>
+                </article>
+            </div>
+
+        </div><!-- /.container -->
+    </main>
+
+    <!-- ══ FOOTER LANDMARK ═══════════════════════════════ -->
+    <footer>
+        <div class="container">
+            <nav class="footer-links" aria-label="Footer Navigation">
+                <a href="#overview">About</a>
+                <a href="#screenshots">Screenshots</a>
+                <a href="#features">Features</a>
+                <a href="#diagnostics">Diagnostics</a>
+                <a href="#handover">Handover Guide</a>
+                <a href="#privacy-policy">Privacy Policy</a>
+                <a href="mailto:reebasebastian@icloud.com?subject=Phone%20Diagnosis%20Support">Support</a>
+                <a href="https://reeba256.github.io/">More Apps</a>
+            </nav>
+            <p>Copyright &copy; 2026 Phone Diagnosis. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
