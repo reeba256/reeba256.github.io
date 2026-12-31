@@ -1,0 +1,280 @@
+# Apps by Reeba Sebastian
+
+> Free iPhone and Android apps by Reeba Sebastian: Indian language keyboards, Catholic prayers, Malayalam stickers, Kerala lottery results and more.
+
+- [All apps](https://reeba256.github.io/)
+- [Support](https://reeba256.github.io/Support/)
+- [Privacy policy](https://reeba256.github.io/privacypolicy/)
+
+## Indic Keyboard
+
+Type Hindi, Malayalam, Tamil, Telugu, Bengali and 21 Indian languages on iPhone using English letters. Free, with voice typing, and works offline.
+
+- [App page](https://reeba256.github.io/indickeyboard/)
+- [App Store](https://apps.apple.com/app/id1244444150) (iOS 16 or later)
+
+**How do I type Hindi on iPhone using English letters?** Install Indic Keyboard, add it in Settings, choose Hindi, and type the word as it sounds. Typing “namaste” gives नमस्ते.
+
+**Is there a Manglish keyboard for iPhone?** Yes. Choose Malayalam in Indic Keyboard and type in Manglish. Typing “namaskaram” gives നമസ്കാരം.
+
+**Which languages does Indic Keyboard support?** 21: Assamese, Bengali, Bodo, Gujarati, Hindi, Kannada, Kashmiri, Konkani, Maithili, Malayalam, Manipuri, Marathi, Nepali, Odia, Punjabi, Sanskrit, Sindhi, Sinhala, Tamil, Telugu and Urdu.
+
+**Does it work without internet?** Yes. Typing and word conversion work offline.
+
+**Does it work in WhatsApp?** Yes. It works in WhatsApp and in other apps where you can type.
+
+## Ezhuthaani Keyboard
+
+Ezhuthaani is a free Malayalam keyboard for iPhone with Manglish typing, handwriting, voice typing and 4 Malayalam layouts. Manglish works offline.
+
+- [App page](https://reeba256.github.io/ezhuthaani/)
+- [App Store](https://apps.apple.com/app/id1283956610) (iOS 16 or later)
+
+**How do I type Malayalam on iPhone?** Install Ezhuthaani, add it under Settings, General, Keyboard, Keyboards, then switch to it with the globe key. You can type in Manglish, use Malayalam keys, write by hand or speak.
+
+**What is a Manglish keyboard?** A keyboard where you type Malayalam words in English letters and get Malayalam script.
+
+**Is there a Malayalam handwriting keyboard for iPhone?** Yes. Ezhuthaani has a handwriting keyboard. Draw the letters and it converts them to Malayalam text.
+
+**Does Ezhuthaani work without internet?** Manglish typing works offline. With internet you also get online word suggestions.
+
+**Is Ezhuthaani free?** Yes, it is a free download on the App Store.
+
+## Handwriting Keyboard
+
+Write with your finger or Apple Pencil and get typed text in any app. Free handwriting keyboard for iPhone and iPad with 100+ languages, offline.
+
+- [App page](https://reeba256.github.io/handwriting/)
+- [App Store](https://apps.apple.com/app/id1360599939) (iOS 17 or later)
+
+**Can I write by hand on an iPhone keyboard?** Yes. Handwriting Keyboard adds a writing area in place of the keys. Write with your finger and it becomes typed text.
+
+**Does it work with Apple Pencil?** Yes. On an iPad that supports Apple Pencil, you can write with it or with your finger.
+
+**How is it different from Scribble on iPad?** Scribble needs an Apple Pencil on iPad. Handwriting Keyboard also works on iPhone, with a finger, and in over 100 languages.
+
+**Does handwriting recognition work offline?** Yes, it works without internet.
+
+**Is there a Chinese or Japanese handwriting keyboard for iPhone?** Yes. Handwriting Keyboard supports Chinese (Simplified and Traditional), Cantonese and Japanese.
+
+## Handwriting Keyboard (Indian languages)
+
+Write Hindi, Malayalam, Tamil, Telugu, Bengali, Urdu and more by hand on iPhone and iPad and get typed text. Free, and works offline in any app.
+
+- [App page](https://reeba256.github.io/indichandwriting/)
+- [App Store](https://apps.apple.com/app/id1360599939) (iOS 17 or later)
+
+**Is there a Hindi handwriting keyboard for iPhone?** Yes. Handwriting Keyboard lets you write Hindi with your finger and turns it into typed Devanagari text.
+
+**Can I write Malayalam by hand on iPhone?** Yes. Choose Malayalam in Handwriting Keyboard and write with your finger or Apple Pencil.
+
+**Does it need internet?** No. Handwriting recognition works offline.
+
+**Is it free?** Yes, it is a free download for iPhone and iPad.
+
+## Chime: Speaking Clock
+
+Chime tells you the time out loud and rings every hour, half hour or 15 minutes on iPhone. 10 voices, 30+ chime sounds and quiet hours. Free.
+
+- [App page](https://reeba256.github.io/chime/)
+- [App Store](https://apps.apple.com/app/id1369098015) (iOS 15 or later)
+
+**Can an iPhone chime every hour?** Yes, with an app. Chime rings or speaks the time every hour, half hour or quarter hour.
+
+**Can my iPhone tell me the time out loud?** Yes. Chime has 10 voices that announce the hour.
+
+**Does it work when the app is closed?** Yes. Chime uses notification sounds, so keep notifications and sounds turned on.
+
+**Can I stop it at night?** Yes. Set quiet hours and Chime stays silent during them.
+
+**Is Chime free?** Yes, it is a free download on the App Store.
+
+## Sudoku Puzzle: Classic
+
+Sudoku Puzzle: Classic is a free, simple sudoku game for iPhone with unlimited puzzles, 3 difficulty levels, hints and optional mistake checking.
+
+- [App page](https://reeba256.github.io/sudoku/)
+- [App Store](https://apps.apple.com/app/id1350664579) (iOS 9 or later)
+
+**Is this sudoku game free?** Yes. It is a free download and has no in-app purchases.
+
+**How many puzzles are there?** Unlimited. You can keep playing new puzzles at all three levels.
+
+**Can it show my mistakes?** Yes. Mistake checking is optional, so you can turn it on or off.
+
+**Does it have hints?** Yes, you can ask for a hint when you’re stuck.
+
+## Lottery Results: Kerala
+
+Check Kerala lottery results on iPhone and Android. Scan the ticket barcode or type the number to see prizes, and view previous days’ results. Free.
+
+- [App page](https://reeba256.github.io/KeralaLotteryResults/)
+- [App Store](https://apps.apple.com/app/id1565712667) (iOS 15 or later)
+- [Google Play](https://play.google.com/store/apps/details?id=com.jktkerala.lotteryresults)
+
+**How can I check my Kerala lottery ticket on my phone?** Open Lottery Results: Kerala, then scan the ticket’s barcode or type its number. The app shows whether it appears in the results.
+
+**Is there a Kerala lottery result app for iPhone?** Yes. It is on the App Store for iPhone and on Google Play for Android.
+
+**Can I see yesterday’s Kerala lottery result?** Yes. The app has results from previous days.
+
+**Is this an official Kerala lottery app?** No. It is an independent app. Always confirm a win against the official published result.
+
+**Do I need to register?** No, and the app is free.
+
+## Soccer Mates
+
+Soccer Mates is a free two player game for one iPhone or iPad. Tap your side as fast as you can to push the ball to the other end. No second phone needed.
+
+- [App page](https://reeba256.github.io/2ptapball/)
+- [App Store](https://apps.apple.com/app/id6444374948) (iOS 15 or later)
+
+**What two player games can we play on the same phone?** Soccer Mates is one. Both players tap on the same iPhone or iPad, so you need only one device.
+
+**What happened to 2P Tap Ball?** It is now called Soccer Mates. The App Store link is the same.
+
+**Is Soccer Mates free?** Yes, it is a free download.
+
+## Phixit.in
+
+Phixit (formerly Hire) is a free app to find local workers for repairs, home projects and daily tasks. Call or chat directly, with no agents or commission.
+
+- [App page](https://reeba256.github.io/hire/)
+- [App Store](https://apps.apple.com/app/id1518992017) (iOS 15 or later)
+
+**How do I find local workers near me?** Open Phixit, choose the work you need and see workers in your area. You can call or message them directly.
+
+**Does Phixit charge a fee?** No. The app is free, with no agent fees or commission. You agree the price of the work with the worker.
+
+**What happened to the Hire app?** Hire is now called Phixit.in.
+
+**Can workers register?** Yes. Workers can create a profile and show photos of their work.
+
+## Catholic Prayers (español)
+
+App gratis de oraciones católicas en español: oraciones diarias, letanías, novenas, oraciones marianas y a los santos. Con widget bíblico y contador.
+
+- [App page](https://reeba256.github.io/oracionesp/)
+- [App Store](https://apps.apple.com/app/id1131116859) (iOS 15 or later)
+- [Google Play](https://play.google.com/store/apps/details?id=com.prayers.catholicprayers)
+
+**¿Hay una app gratis de oraciones católicas en español?** Sí. Catholic Prayers es gratis y está disponible en español.
+
+**¿Qué pasó con la app Oraciones?** Ya no está en las tiendas. Recomendamos usar Catholic Prayers en español.
+
+**¿Qué oraciones tiene?** Oraciones diarias, letanías, novenas, oraciones marianas, a Jesús y a los santos, entre otras.
+
+## CardWise Pro
+
+CardWise Pro organizes your credit cards and shows which one earns the most cashback or points in each category. Card data stays on your device.
+
+- [App page](https://reeba256.github.io/cardwisepro/)
+- CardWise Pro isn’t on the App Store right now.
+
+**How do I know which credit card to use?** Compare the reward rate of each card for what you are buying. CardWise Pro does this by category for the cards in your wallet.
+
+**Where is my card data stored?** Locally, on your device.
+
+## Catholic Prayers
+
+Free Catholic prayers app for iPhone and Android. Daily prayers, novenas, litanies, Marian prayers, daily readings, Bible widget and prayer counter.
+
+- [App page](https://reeba256.github.io/catholicprayers/)
+- [App Store](https://apps.apple.com/app/id1131116859) (iOS 15 or later)
+- [Google Play](https://play.google.com/store/apps/details?id=com.prayers.catholicprayers)
+
+**Is there a free Catholic prayer app?** Yes. Catholic Prayers is a free download for iPhone and Android.
+
+**What prayers are in the app?** Daily prayers, occasional prayers, litanies, novenas, Marian prayers, prayers to Jesus and prayers to the saints.
+
+**Does it have daily readings?** Yes. The iPhone app shows daily readings, a daily thought and the current liturgical season.
+
+**Which languages is it in?** English, and also Spanish, French, Italian, Polish, Portuguese and Filipino.
+
+**Can I pray hands-free?** Yes. The full-screen teleprompter scrolls the prayer at a speed you choose.
+
+## Prarthanamanjari
+
+Free Malayalam Christian prayer app for iPhone and Android. Daily prayers, Yama prarthanakal, Japamala, Holy Mass, daily readings and Vachanapetti.
+
+- [App page](https://reeba256.github.io/prarthanamanjari/)
+- [App Store](https://apps.apple.com/app/id1287152030) (iOS 15 or later)
+- [Google Play](https://play.google.com/store/apps/details?id=com.prarthana.prarthanamanjari)
+
+**Is there a Malayalam Christian prayer app?** Yes. Prarthanamanjari is a free app with Catholic prayers in Malayalam, for iPhone and Android.
+
+**Which prayers does Prarthanamanjari have?** Daily and common prayers, Yama prarthanakal, Prabodhana japangal, Japamala, Holy Mass, Vanakkamasam, Madhyastha prarthanakal and more.
+
+**Does it have daily readings?** Yes, along with reminders for important dates.
+
+**What is Vachanapetti?** A Bible verse box. The app has a Vachanapetti widget that shows verses on your home screen.
+
+**Can I find nearby churches?** Yes, the app can show churches near you.
+
+## Phone Diagnosis
+
+Test an iPhone before you buy or sell. Phone Diagnosis checks screen, cameras, speakers, sensors, battery and Face ID, and makes a PDF report. Free.
+
+- [App page](https://reeba256.github.io/phonediagnosis/)
+- [App Store](https://apps.apple.com/app/id6832833981) (iOS 15 or later)
+
+**How do I test a used iPhone before buying?** Run Quick Scan in Phone Diagnosis, then test the screen, cameras, speakers and buttons in Detailed Scan. Use Handover Check for battery health, carrier lock, Apple Account sign-out and Find My.
+
+**Is there a free iPhone diagnostic app?** Yes. Phone Diagnosis is a free download on the App Store.
+
+**What does the app test?** Touch screen, display, vibration, buttons, cameras, microphones, speakers, motion sensors, compass, Face ID or Touch ID, Wi-Fi, mobile data, Bluetooth and calls.
+
+**Can I share the results?** Yes. You can save them as a PDF and send it to the buyer or seller.
+
+**Does it check battery health?** Yes. Battery health is one of the guided steps in Handover Check.
+
+## Malayalam Sticker Studio
+
+Free Malayalam stickers for WhatsApp with audio: movie dialogues with sound, funny GIFs and troll photo comments. For iPhone and Android.
+
+- App name: Malayalam Sticker Studio
+- Works with: WhatsApp
+- Language: Malayalam stickers, English app
+- Sticker types: Audio, animated GIF and photo
+- Price: Free, with ads
+- iPhone: iOS 16 or later
+- Android: Android 6.0 or later
+- Developer: Reeba Sebastian
+- [App page](https://reeba256.github.io/malayalamstickers/)
+- [App Store](https://apps.apple.com/app/id1440599088)
+- [Google Play](https://play.google.com/store/apps/details?id=com.jeethukthomas.whatsappstickerapp)
+- [Privacy policy](https://reeba256.github.io/malayalamstickers/privacy.html)
+
+### Questions
+
+### How do I get Malayalam stickers with audio on WhatsApp?
+
+Install Malayalam Sticker Studio, open the Audio tab, pick a pack and tap Add to WhatsApp. When you send one of those stickers, your friend can tap it to hear the dialogue.
+
+### Is there a Malayalam sticker app for iPhone?
+
+Yes. Malayalam Sticker Studio is on the App Store for iPhone and on Google Play for Android.
+
+### Are the Malayalam stickers free?
+
+Yes. The app and its sticker packs are free, and there is no sign-in. The app shows ads.
+
+### Why do my audio stickers have no sound?
+
+Your WhatsApp may be too old. Sticker sound needs WhatsApp 2.26.48.23 or later on iPhone, or 2.26.48.10 or later on Android. Update WhatsApp, then add the pack again.
+
+### What kinds of Malayalam stickers are there?
+
+Audio stickers with movie dialogues, animated GIF stickers and still photo stickers. Moods include funny, happy, sad, angry, sarcasm, romance, shock, fear, confused and mass, plus festivals and greetings.
+
+### Can I hear a sticker before I add it?
+
+Yes. Open an audio pack in the app and tap any sticker to play it.
+
+### Do I need to update the app to get new stickers?
+
+No. New packs appear in the app by themselves. On Android, packs you already added to WhatsApp also update. On iPhone, the app offers to add the new version.
+
+### Is this app made by WhatsApp?
+
+No. It is an independent app by Reeba Sebastian and is not affiliated with WhatsApp or Meta.
