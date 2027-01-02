@@ -2,25 +2,22 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
     <title>Indic Keyboard for iPhone: Hindi, Malayalam, Tamil &amp; More</title>
-    <meta name="description" content="Type Hindi, Malayalam, Tamil, Telugu, Bengali and 21 Indian languages on iPhone using English letters. Free, with voice typing, and works offline.">
+    <meta name="description" content="Type Hindi, Malayalam, Tamil, Telugu, Bengali and 21 Indic languages on iPhone using English letters. Free, with voice typing, and works offline.">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
     <meta name="author" content="Reeba Sebastian">
     <link rel="canonical" href="https://reeba256.github.io/indickeyboard/">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://reeba256.github.io/indickeyboard/">
     <meta property="og:title" content="Indic Keyboard for iPhone: Hindi, Malayalam, Tamil &amp; More">
-    <meta property="og:description" content="Type Hindi, Malayalam, Tamil, Telugu, Bengali and 21 Indian languages on iPhone using English letters. Free, with voice typing, and works offline.">
+    <meta property="og:description" content="Type Hindi, Malayalam, Tamil, Telugu, Bengali and 21 Indic languages on iPhone using English letters. Free, with voice typing, and works offline.">
     <meta property="og:image" content="https://reeba256.github.io/indickeyboard/share.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="apple-itunes-app" content="app-id=1244444150">
-    <link rel="icon" href="IndicLogo.png">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Malayalam:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="icon" href="icon-512.jpg">
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -30,9 +27,9 @@
       "@id": "https://reeba256.github.io/indickeyboard/",
       "url": "https://reeba256.github.io/indickeyboard/",
       "name": "Indic Keyboard for iPhone: Hindi, Malayalam, Tamil & More",
-      "description": "Type Hindi, Malayalam, Tamil, Telugu, Bengali and 21 Indian languages on iPhone using English letters. Free, with voice typing, and works offline.",
+      "description": "Type Hindi, Malayalam, Tamil, Telugu, Bengali and 21 Indic languages on iPhone using English letters. Free, with voice typing, and works offline.",
       "inLanguage": "en",
-      "dateModified": "2026-12-31",
+      "dateModified": "2027-01-02",
       "mainEntity": {
         "@id": "https://reeba256.github.io/indickeyboard/#app"
       },
@@ -42,7 +39,7 @@
       "@type": "MobileApplication",
       "@id": "https://reeba256.github.io/indickeyboard/#app",
       "name": "Indic Keyboard",
-      "description": "Type Hindi, Malayalam, Tamil, Telugu, Bengali and 21 Indian languages on iPhone using English letters. Free, with voice typing, and works offline.",
+      "description": "Type Hindi, Malayalam, Tamil, Telugu, Bengali and 21 Indic languages on iPhone using English letters. Free, with voice typing, and works offline.",
       "url": "https://reeba256.github.io/indickeyboard/",
       "image": "https://reeba256.github.io/indickeyboard/share.jpg",
       "applicationCategory": "UtilitiesApplication",
@@ -897,6 +894,66 @@
         .app-grid img, .app-grid .ico { inline-size: 56px; block-size: 56px; border-radius: 13px; object-fit: contain; flex-shrink: 0; display: grid; place-items: center; font-size: 30px; }
         .app-grid strong { display: block; }
         .app-grid span.d { font-size: 0.9rem; color: var(--color-muted); }
+            /* ── iPhone-first layout ───────────────────────── */
+        html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+        body { padding-inline: env(safe-area-inset-left) env(safe-area-inset-right); }
+        footer { padding-block-end: calc(2.25rem + env(safe-area-inset-bottom)); }
+        a, button, summary { -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
+        :focus-visible { outline: 3px solid var(--brand-blue); outline-offset: 3px; }
+        h1, h2 { text-wrap: balance; }
+        .appstore-badge { display: inline-block; line-height: 0; border-radius: 9px; }
+        .appstore-badge img { display: block; inline-size: 180px; block-size: auto; }
+        .app-icon-wrap { padding: 0; overflow: hidden; }
+        .app-icon-img { border-radius: inherit; }
+        .rating-line { font-size: 0.95rem; color: var(--color-muted); }
+        .rating-line strong { color: var(--color-text); }
+
+        .type-demo { inline-size: 100%; max-inline-size: 440px; }
+        .demo-chips { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.5rem; }
+        .demo-chips button {
+            min-block-size: 44px; border-radius: 999px; border: 1px solid var(--color-border);
+            background: var(--color-bg); color: var(--color-text); font: 600 0.95rem var(--font-main); cursor: pointer;
+        }
+        .demo-chips button[aria-pressed="true"] { background: var(--brand-primary); border-color: var(--brand-primary); color: #ffffff; }
+        .demo-result {
+            margin-block-start: 0.75rem; padding: 1rem; border-radius: var(--radius-md);
+            background: var(--brand-light); display: grid; gap: 0.15rem;
+        }
+        .demo-typed { color: var(--color-muted); font-size: 1rem; }
+        .demo-got { font-size: 2rem; font-weight: 700; line-height: 1.5; color: var(--brand-label); }
+
+        .lang-table td { overflow-wrap: normal; }
+        .lang-table .aka { display: block; font-size: 0.8rem; font-weight: 500; }
+        .lang-table td:last-child { font-size: 1.1rem; }
+        .specs-table.lang-table th { inline-size: auto; }
+        .faq-item summary { min-block-size: 44px; align-content: center; }
+
+        @media (hover: none) {
+            .card:hover { box-shadow: var(--shadow-card); }
+            .feature-box:hover { border-color: var(--color-border); transform: none; }
+            .app-icon-wrap:hover { transform: none; }
+        }
+
+        @media (max-width: 600px) {
+            header { padding-block: 1.75rem 1.5rem; }
+            .header-inner { gap: 0.8rem; }
+            .app-icon-wrap { inline-size: 84px; block-size: 84px; border-radius: 19px; }
+            .container { padding-inline: 1rem; }
+            main { padding-block: 1.25rem 1.5rem; }
+            .section-gap { gap: 1.25rem; }
+            .card-header { padding: 1rem 1.1rem 0.7rem; }
+            .card-body { padding: 1.1rem; }
+            .features-grid { gap: 0; }
+            .feature-box { padding: 1rem 0; border: 0; border-radius: 0; background: none; border-block-end: 1px solid var(--color-border); }
+            .feature-box:first-child { padding-block-start: 0; }
+            .feature-box:last-child { padding-block-end: 0; border-block-end: 0; }
+            .feature-box p, .steps-list li, .specs-table { font-size: 1rem; }
+            .steps-list li { padding: 0.85rem; }
+            .lang-table.specs-table th, .lang-table.specs-table td { padding: 0.65rem 0.45rem; }
+            .lang-table.specs-table, .lang-table td:last-child { font-size: clamp(0.8rem, 4vw, 1rem); }
+            footer .footer-links { flex-direction: column; gap: 0; }
+            footer .footer-links a { min-block-size: 44px; display: grid; place-items: center; }
+        }
     </style>
 </head>
 <body>
@@ -904,15 +961,26 @@
     <header>
         <div class="container">
             <div class="header-inner">
-                <div class="app-icon-wrap"><img class="app-icon-img" src="IndicLogo.png" alt="Indic Keyboard app icon" width="102" height="102" style="object-fit:contain"></div>
-                <p class="app-name">Indic Keyboard</p>
-                <h1>Indian Language Keyboard for iPhone</h1>
-                <p class="header-tagline">Type how it sounds in English letters. Get your own script, in 21 Indian languages.</p>
+                <div class="app-icon-wrap"><img class="app-icon-img" src="icon-512.jpg" alt="Indic Keyboard app icon" width="102" height="102"></div>
+                <h1>Indic Keyboard</h1>
+                <p class="header-tagline">Type how it sounds in English letters. Get your own script, in 21 Indic languages.</p>
                 <div class="store-badge-group">
-                    <a class="appstore-button" href="https://apple.co/3NzFeEM" target="_blank" rel="noopener" aria-label="Indic Keyboard: App Store">
-                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
-                        <span class="btn-text"><span class="btn-sub">Download on the</span><span class="btn-main">App Store</span></span>
-                    </a>
+                    <a class="appstore-badge" href="https://apple.co/3NzFeEM"><img src="app-store-badge.svg" alt="Download Indic Keyboard on the App Store" width="180" height="60"></a>
+                </div>
+                <p class="rating-line"><strong>★ 4.6 out of 5</strong> from 51,000+ ratings in India</p>
+                <div class="type-demo">
+                    <div class="demo-chips" role="group" aria-label="See an example in your language">
+                        <button type="button" aria-pressed="true" data-lang="ne" data-typed="kasto chha" data-got="कस्तो छ">Nepali</button>
+                        <button type="button" aria-pressed="false" data-lang="ml" data-typed="namaskaram" data-got="നമസ്കാരം">Malayalam</button>
+                        <button type="button" aria-pressed="false" data-lang="si" data-typed="ayubowan" data-got="ආයුබෝවන්">Sinhala</button>
+                        <button type="button" aria-pressed="false" data-lang="hi" data-typed="namaste" data-got="नमस्ते">Hindi</button>
+                        <button type="button" aria-pressed="false" data-lang="ta" data-typed="vanakkam" data-got="வணக்கம்">Tamil</button>
+                        <button type="button" aria-pressed="false" data-lang="kn" data-typed="namaskara" data-got="ನಮಸ್ಕಾರ">Kannada</button>
+                    </div>
+                    <div class="demo-result" aria-live="polite">
+                        <span class="demo-typed">You type: <strong id="demo-typed">kasto chha</strong></span>
+                        <span class="demo-got" id="demo-got" lang="ne">कस्तो छ</span>
+                    </div>
                 </div>
             </div>
         </div>
@@ -925,8 +993,8 @@
                 <div class="card-header"><h2>What Is Indic Keyboard?</h2></div>
                 <div class="card-body">
                     <p class="lead-text">Type “namaste”, get नमस्ते.</p>
-                    <p><strong>Indic Keyboard</strong> is a free iPhone keyboard that turns English letters into Indian scripts as you type. If you already text in Hinglish, Manglish or Tanglish, you know how to use it. It works in WhatsApp, Instagram, iMessage, Gmail, Notes and other apps, and typing works without internet.</p>
-                    <p>It has more than 50,000 ratings on the App Store in India (December 2026).</p>
+                    <p><strong>Indic Keyboard</strong> is a free iPhone keyboard that turns English letters into Indic scripts as you type. If you already text in Hinglish, Manglish or Tanglish, you know how to use it. It works in WhatsApp, Instagram, iMessage, Gmail, Notes and other apps, and typing works without internet.</p>
+                    <p>It is rated 4.6 out of 5 from more than 51,000 ratings on the App Store in India (January 2027).</p>
                 </div>
             </section>
 
@@ -940,7 +1008,7 @@
                         </div>
                         <div class="feature-box">
                             <div class="feature-icon-title"><div class="feature-icon" aria-hidden="true">🎙️</div><h3>Voice Typing</h3></div>
-                            <p>Speak instead of typing, right inside the keyboard.</p>
+                            <p>Speak instead of typing, right inside the keyboard. It works without internet too.</p>
                         </div>
                         <div class="feature-box">
                             <div class="feature-icon-title"><div class="feature-icon" aria-hidden="true">✈️</div><h3>Works Offline</h3></div>
@@ -957,7 +1025,26 @@
             <section class="card" id="languages-and-examples">
                 <div class="card-header"><h2>Languages and Examples</h2></div>
                 <div class="card-body">
-<div class="table-wrap"><table class="specs-table"><thead><tr><th scope="col">Language</th><th scope="col">You type</th><th scope="col">You get</th><th scope="col">Also called</th></tr></thead><tbody><tr><th scope="row">Hindi</th><td>namaste</td><td>नमस्ते</td><td>Hinglish</td></tr><tr><th scope="row">Malayalam</th><td>namaskaram</td><td>നമസ്കാരം</td><td>Manglish</td></tr><tr><th scope="row">Tamil</th><td>vanakkam</td><td>வணக்கம்</td><td>Tanglish</td></tr><tr><th scope="row">Telugu</th><td>namaskaram</td><td>నమస్కారం</td><td>Tenglish</td></tr><tr><th scope="row">Kannada</th><td>namaskara</td><td>ನಮಸ್ಕಾರ</td><td>Kanglish</td></tr><tr><th scope="row">Bengali</th><td>nomoshkar</td><td>নমস্কার</td><td>Banglish</td></tr><tr><th scope="row">Marathi</th><td>namaskar</td><td>नमस्कार</td><td>Minglish</td></tr><tr><th scope="row">Gujarati</th><td>namaste</td><td>નમસ્તે</td><td>Gujlish</td></tr><tr><th scope="row">Punjabi</th><td>sat sri akal</td><td>ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ</td><td>Roman Punjabi</td></tr><tr><th scope="row">Urdu</th><td>adaab</td><td>آداب</td><td>Roman Urdu</td></tr><tr><th scope="row">Nepali</th><td>ramro</td><td>राम्रो</td><td>Romanized Nepali</td></tr><tr><th scope="row">Assamese</th><td>nomoskar</td><td>নমস্কাৰ</td><td>Roman Assamese</td></tr><tr><th scope="row">Odia</th><td>namaskar</td><td>ନମସ୍କାର</td><td>Roman Odia</td></tr><tr><th scope="row">Sanskrit</th><td>suprabhatam</td><td>सुप्रभातम्</td><td>Roman Sanskrit</td></tr></tbody></table></div><p class="fine-print">Also: Sinhala (Singlish), Konkani, Kashmiri, Sindhi, Maithili, Bodo and Manipuri (Meitei).</p>
+<table class="specs-table lang-table"><thead><tr><th scope="col">Language</th><th scope="col">You type</th><th scope="col">You get</th></tr></thead><tbody>
+<tr><th scope="row">Hindi<span class="aka">Hinglish</span></th><td>namaste</td><td>नमस्ते</td></tr>
+<tr><th scope="row">Malayalam<span class="aka">Manglish</span></th><td>namaskaram</td><td>നമസ്കാരം</td></tr>
+<tr><th scope="row">Tamil<span class="aka">Tanglish</span></th><td>vanakkam</td><td>வணக்கம்</td></tr>
+<tr><th scope="row">Telugu<span class="aka">Tenglish</span></th><td>namaskaram</td><td>నమస్కారం</td></tr>
+<tr><th scope="row">Kannada<span class="aka">Kanglish</span></th><td>namaskara</td><td>ನಮಸ್ಕಾರ</td></tr>
+<tr><th scope="row">Bengali<span class="aka">Banglish</span></th><td>nomoshkar</td><td>নমস্কার</td></tr>
+<tr><th scope="row">Marathi<span class="aka">Minglish</span></th><td>namaskar</td><td>नमस्कार</td></tr>
+<tr><th scope="row">Gujarati<span class="aka">Gujlish</span></th><td>namaste</td><td>નમસ્તે</td></tr>
+<tr><th scope="row">Punjabi<span class="aka">Roman Punjabi</span></th><td>sat sri akal</td><td>ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ</td></tr>
+<tr><th scope="row">Urdu<span class="aka">Roman Urdu</span></th><td>adaab</td><td>آداب</td></tr>
+<tr><th scope="row">Nepali<span class="aka">Romanized Nepali</span></th><td>ramro</td><td>राम्रो</td></tr>
+<tr><th scope="row">Sinhala<span class="aka">Singlish</span></th><td>ayubowan</td><td>ආයුබෝවන්</td></tr>
+<tr><th scope="row">Assamese<span class="aka">Roman Assamese</span></th><td>nomoskar</td><td>নমস্কাৰ</td></tr>
+<tr><th scope="row">Odia<span class="aka">Roman Odia</span></th><td>namaskar</td><td>ନମସ୍କାର</td></tr>
+<tr><th scope="row">Sanskrit<span class="aka">Roman Sanskrit</span></th><td>suprabhatam</td><td>सुप्रभातम्</td></tr>
+<tr><th scope="row">Konkani<span class="aka">Roman Konkani</span></th><td>dev borem korum</td><td>देव बरें करूं</td></tr>
+<tr><th scope="row">Maithili<span class="aka">Roman Maithili</span></th><td>ahan kena chhi</td><td>अहाँ केना छी</td></tr>
+<tr><th scope="row">Bodo<span class="aka">Roman Bodo</span></th><td>khulumbai</td><td>खुलुमबाय</td></tr>
+</tbody></table><p class="fine-print">Also: Kashmiri, Sindhi and Manipuri (Meitei).</p>
                 </div>
             </section>
 
@@ -1016,10 +1103,7 @@
                 <h2>Get Indic Keyboard</h2>
                 <p>Free on the App Store.</p>
                 <div class="store-badge-group">
-                    <a class="appstore-button" href="https://apple.co/3NzFeEM" target="_blank" rel="noopener" aria-label="Indic Keyboard: App Store">
-                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
-                        <span class="btn-text"><span class="btn-sub">Download on the</span><span class="btn-main">App Store</span></span>
-                    </a>
+                    <a class="appstore-badge" href="https://apple.co/3NzFeEM"><img src="app-store-badge.svg" alt="Download Indic Keyboard on the App Store" width="180" height="60"></a>
                 </div>
             </section>
 
@@ -1030,7 +1114,7 @@
         <div class="container">
             <nav class="footer-links" aria-label="Footer Navigation">
                 <a href="../ezhuthaani/">Ezhuthaani Malayalam Keyboard</a>
-                <a href="../indichandwriting/">Handwriting for Indian languages</a>
+                <a href="../indichandwriting/">Handwriting for Indic languages</a>
                 <a href="../malayalamstickers/">Malayalam Sticker Studio</a>
                 <a href="../">All Apps</a>
                 <a href="../privacypolicy/">Privacy Policy</a>
@@ -1039,6 +1123,18 @@
             <p>Copyright &copy; 2026 Reeba Sebastian</p>
         </div>
     </footer>
+
+    <script>
+        document.querySelectorAll('.demo-chips button').forEach(function (b, _, all) {
+            b.addEventListener('click', function () {
+                all.forEach(function (o) { o.setAttribute('aria-pressed', String(o === b)); });
+                document.getElementById('demo-typed').textContent = b.dataset.typed;
+                var got = document.getElementById('demo-got');
+                got.lang = b.dataset.lang;
+                got.textContent = b.dataset.got;
+            });
+        });
+    </script>
 
 </body>
 </html>
